@@ -14,6 +14,12 @@ DATOS
 La ronda y la configuración se guardan en el almacenamiento local del navegador de ese iPhone. No se sincronizan automáticamente con otros dispositivos. No borres los datos del sitio si quieres conservar la ronda.
 
 REGLAS IMPLEMENTADAS
+- Nueva sección Parejas, independiente de Individual, con 4, 5 o 6 jugadores.
+- 4 jugadores: las 3 combinaciones posibles; 5: pareja base elegida por el usuario contra las 3 combinaciones restantes; 6: 3 parejas elegidas y todos contra todos.
+- En Parejas se comparan score neto bajo contra bajo y alto contra alto; cada comparación vale +1/-1/0.
+- La diferencia de hándicap de los equipos se aplica al jugador de mayor hándicap del equipo que recibe la ventaja, según el índice del hoyo.
+- Valores fijos editables para 1.ª vuelta, 2.ª vuelta y total de 18 hoyos; cada jugador gana o paga el importe completo en cada match.
+- Los scores, par e índice se comparten entre Individual y Parejas; los resultados de cada modalidad se guardan por separado.
 - 4, 5 o 6 jugadores; nombres y hándicaps editables.
 - Par 3/4/5 y ventaja del campo 1–18 en cada hoyo.
 - Matches por parejas: +1, -1 o 0.
@@ -22,3 +28,9 @@ REGLAS IMPLEMENTADAS
 - O'yes: cada posición se compara con las posiciones registradas; cada victoria suma 1 y cada derrota resta 1. Campos vacíos no generan puntos.
 - Acumulado por concepto y saldo económico = puntos × valor por punto.
 - Los hoyos se pueden volver a abrir y corregir; nueva ronda reinicia los 18 hoyos conservando jugadores y valor por punto.
+
+ACTUALIZAR UNA INSTALACIÓN EXISTENTE
+1. En el mismo hosting y la misma carpeta/URL donde está publicada la versión anterior, reemplaza los archivos por los de esta versión.
+2. Conserva la misma dirección HTTPS. No necesitas borrar el icono del iPhone.
+3. Cierra CORTA GOLF por completo y vuelve a abrirla. Si sigue mostrando la versión anterior, abre la URL en Safari y recarga una vez.
+4. La versión nueva conserva la clave de almacenamiento local para mantener la configuración y los datos existentes; la sección Parejas empieza sin resultados hasta que captures sus hoyos.
