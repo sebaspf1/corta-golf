@@ -1,0 +1,24 @@
+CORTA GOLF — paquete de aplicación web instalable (PWA)
+
+IMPORTANTE
+Este paquete crea una aplicación web progresiva con apariencia de app y funcionamiento offline después de la primera carga. Para instalarla desde Safari en iPhone, los archivos deben publicarse en una dirección HTTPS. Un archivo ZIP por sí solo no se puede instalar como una app nativa de iOS.
+
+PUBLICAR Y AÑADIR AL IPHONE
+1. Publica el contenido completo de esta carpeta en un hosting estático HTTPS (por ejemplo, GitHub Pages, Netlify o un dominio propio).
+2. Abre la URL publicada en Safari en el iPhone.
+3. Pulsa Compartir → Añadir a pantalla de inicio.
+4. Activa “Abrir como app web” si aparece y pulsa Añadir.
+5. Abre CORTA GOLF desde el icono de la pantalla de inicio.
+
+DATOS
+La ronda y la configuración se guardan en el almacenamiento local del navegador de ese iPhone. No se sincronizan automáticamente con otros dispositivos. No borres los datos del sitio si quieres conservar la ronda.
+
+REGLAS IMPLEMENTADAS
+- 4, 5 o 6 jugadores; nombres y hándicaps editables.
+- Par 3/4/5 y ventaja del campo 1–18 en cada hoyo.
+- Matches por parejas: +1, -1 o 0.
+- Golpes de ventaja: floor(diferencia/18) + 1 si el residuo de la diferencia es mayor o igual al índice del hoyo.
+- Honores: cada honor suma 1 al jugador que lo registra y resta 1 a cada rival.
+- O'yes: cada posición se compara con las posiciones registradas; cada victoria suma 1 y cada derrota resta 1. Campos vacíos no generan puntos.
+- Acumulado por concepto y saldo económico = puntos × valor por punto.
+- Los hoyos se pueden volver a abrir y corregir; nueva ronda reinicia los 18 hoyos conservando jugadores y valor por punto.

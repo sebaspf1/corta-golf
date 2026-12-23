@@ -1,0 +1,11 @@
+{
+  "name": "CORTA GOLF",
+  "short_name": "CORTA GOLF",
+  "description": "Tarjeta de apuestas de golf: matches, honores, O'yes y liquidación.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f2",
+  "theme_color": "#10251f",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
